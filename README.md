@@ -1,7 +1,6 @@
 # Moneywise — Financial Literacy Education Website
 
-**Student:** Shikha Tomar · **ID:** BTCB26O1065 · **Allocation:** 65  
-**Course:** Web Technology Lab (30261107)
+**Student:** Aman kumar · **ID:** S26cseu0037 · 
 
 ## Run the site
 
